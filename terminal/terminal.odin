@@ -2,7 +2,6 @@ package terminal
 
 import "core:os"
 import "core:sys/posix"
-import "core:sys/windows"
 import "keys"
 
 when ODIN_OS == .Windows {
